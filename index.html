@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Starbucks</title>
+  <!-- title-logo -->
+   <link rel="icon" href="https://www.starbucks.in/assets/icon/logo.png">
+
+
+  <link rel="stylesheet" href="./style.css">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet" 
+  integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js" 
+  integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q" crossorigin="anonymous"></script>
+</head>
+<body class="bg-white">
+
+  <!-- Navbar -->
+  <nav class="flex items-center justify-between px-6 py-3 shadow-sm ">
+    
+    <!-- Logo -->
+    <div class="flex items-center">
+      <img src="https://www.starbucks.in/assets/icon/logo.png" class="h-8 w-8" alt="Starbucks Logo">
+    </div>
+
+    <!-- Menu Links -->
+    <ul class="hidden md:flex space-x-6 text-gray-700 font-medium text-sm">
+      <li><a href="#" class="text-black   pb-1">Home</a></li>
+      <li><a href="#">Gift</a></li>
+      <li><a href="#">Order</a></li>
+      <li><a href="#">Pay</a></li>
+      <li><a href="#">Store</a></li>
+      <li><a href="#">Corporate Gifting</a></li>
+    </ul>
+
+    <!-- Search and Profile -->
+    <div class="flex items-center gap-4">
+      
+      <!-- Search Bar -->
+      <div class="relative hidden md:block">
+        <input type="text" placeholder="Looking for something specific?"
+          class="pl-10 pr-4 py-2 rounded-full bg-gray-100 border border-gray-300 text-sm focus:outline-none focus:ring-2 focus:ring-green-400 w-72" />
+        <i class="bi bi-search absolute left-3 top-2.5 text-gray-500 text-sm"></i>
+      </div>
+
+      <!-- Profile Icon -->
+      <div class="p-2 rounded-full border border-gray-300 cursor-pointer hover:bg-gray-100">
+        <i class="bi bi-person text-xl text-gray-600"></i>
+      </div>
+    </div>
+  </nav>
+<section>
+    <div class="bg-teal-900 text-white py-4 px-6 flex items-center justify-between">
+  <!-- Left Text -->
+  <h2 class="text-lg font-semibold">Starbucks Rewards</h2>
+
+  <!-- Right Button -->
+  <button class="border border-white text-white text-sm px-4 py-1 rounded-full hover:bg-white hover:text-teal-900 transition">
+    Know More
+  </button>
+</div>
+</section>
+
+<!-- carousel -->
+ <section>
+     <div id="carouselExampleIndicators" class="carousel slide">
+  <div class="carousel-indicators">
+    <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+    <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="1" aria-label="Slide 2"></button>
+    <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="2" aria-label="Slide 3"></button>
+  </div>
+  <div class="carousel-inner mt-4 p-4">
+    <div class="carousel-item active relative rounded-lg overflow-hidden shadow-lg">
+      <img src="https://cdn.pixabay.com/photo/2019/07/10/19/25/starbucks-4329351_1280.jpg" class="d-block w-100" alt="...">
+      <div class="absolute inset-0 bg-black/50 text-white flex flex-col justify-end p-8">
+        <span class="bg-green-600 text-white text-xs px-2 py-1 rounded-full mb-2 w-max">New</span>
+        <h3 class="text-3xl font-bold mb-2">Try the Blonde Roast!</h3>
+        <p class="mb-4 text-sm max-w-md">Bright ,Sweet Citrus notes and smooth </p>
+        <p>bodey makes this a classic</p>
+        <button class=" text-black ml-18 bg-white font-medium px-6 py-2 rounded-full w-max hover:bg-white">
+          Know More
+        </button>
+      </div>
+    </div>
+    <div class="carousel-item z-index relative rounded-lg overflow-hidden shadow-lg">
+      <img src="https://cdn.pixabay.com/photo/2024/10/13/09/39/ai-generated-9116805_1280.jpg" class="d-block w-100 h-200" alt="...">
+      <div class="absolute inset-0 bg-black/50 text-white flex flex-col justify-end p-8">
+        <span class="bg-green-600 text-white text-xs px-2 py-1 rounded-full mb-2 w-max">Star Bucks</span>
+        <h3 class="text-3xl font-bold mb-2">Bevrage Discription</h3>
+        <p class="mb-4 text-sm max-w-md">Starbucks subscription is Back Your Favourites for Less. Tap for Details.T&CApply</p>
+        <button class=" text-black ml-18 bg-white font-medium px-6 py-2 rounded-full w-max hover:bg-white">
+          Know More
+        </button>
+      </div>
+    </div>
+    <div class="carousel-item relative rounded-lg overflow-hidden shadow-lg">
+      <img src="https://cdn.pixabay.com/photo/2017/08/06/07/10/coffee-2589763_1280.jpg" class="d-block w-100" alt="...">
+      <div class="absolute inset-0 bg-black/50 text-white flex flex-col justify-end p-8">
+        <span class="bg-green-600 text-white text-xs px-2 py-1 rounded-full mb-2 w-max">Just in</span>
+        <h3 class="text-3xl font-bold mb-2">Sip the unusual</h3>
+        <p class="mb-4 text-sm max-w-md">try the barrelled Americano and enjoy the flavour of Rum & plum in your usual go-to!</p>
+        <button class=" text-black ml-18 bg-white font-medium px-6 py-2 rounded-full w-max hover:bg-white">
+          Order now
+        </button>
+      </div>
+    </div>
+  </div>
+  <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Previous</span>
+  </button>
+  <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="next">
+    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Next</span>
+  </button>
+</div>
+   </section>
+
+
+<!-- header carousel -->
+
+ <!-- next contents -->
+  <section >
+    <!-- Section Title -->
+  <h2 class="container text-2xl font-semibold ml-10 mt-10 mb-8 ">Handcrafted Curations</h2>
+
+  <!-- Circular Items Row -->
+  <div class="flex flex-wrap justify-center gap-20 mt-5">
+    
+    <!-- Item -->
+    <div class="flex flex-col  ">
+      <a href="./index2.html"><img src="https://www.starbucks.in/assets/icon/Bestseller.webp" alt="Bestseller" class="w-24 h-24 rounded-full object-cover shadow-md transition-transform duration-300 hover:scale-105" /></a>
+      <span class="mt-2 text-sm font-medium">Bestseller</span>
+    </div>
+
+    <div class="flex flex-col items-center">
+      <a href="./index3.html"><img src="https://www.starbucks.in/assets/icon/Drinks.webp" alt="Drinks" class="w-24 h-24 rounded-full object-cover shadow-md  transition-transform duration-300 hover:scale-105" /></a>
+      <span class="mt-2 text-sm font-medium">Drinks</span>
+    </div>
+
+    <div class="flex flex-col items-center">
+      <a href="./index4.html"><img src="https://www.starbucks.in/assets/icon/Food.webp" alt="Food" class="w-24 h-24 rounded-full object-cover shadow-md   transition-transform duration-300 hover:scale-105" /></a>
+      <span class="mt-2 text-sm font-medium">Food</span>
+    </div>
+
+    <div class="flex flex-col items-center">
+      <img src="https://www.starbucks.in/assets/icon/Merchandise.webp" alt="Merchandise" class="w-24 h-24 rounded-full object-cover shadow-md  transition-transform duration-300 hover:scale-105" />
+      <span class="mt-2 text-sm font-medium">Merchandise</span>
+    </div>
+
+    <div class="flex flex-col items-center">
+      <img src="https://www.starbucks.in/assets/icon/CoffeeAtHome.webp" alt="Coffee at Home" class="w-24 h-24 rounded-full object-cover shadow-md transition-transform duration-300 hover:scale-105" />
+      <span class="mt-2 text-sm font-medium text-center">Coffee At Home</span>
+    </div>
+    <div class="flex flex-col items-center">
+      <img src="https://www.starbucks.in/assets/icon/ReadyToEat.webp" alt="Coffee at Home" class="w-24 h-24 rounded-full object-cover shadow-md  transition-transform duration-300 hover:scale-105" />
+      <span class="mt-2 text-sm font-medium text-center">Ready to Eat</span>
+    </div>
+
+    <!-- Add more items similarly -->
+  </div>
+  </section>
+
+  <section class="bg-gray-200 h-300">
+    
+  <div class="w-100   shadow-md p-6 mt-5 rounded-lg">
+    <div class="flex justify-between items-center mb-4">
+      <h2 class="text-2xl font-semibold ml-10">Barista Recommends</h2>
+      <a href="#" class="text-sm text-gray-500 hover:text-gray-700">View Menu</a>
+    </div>
+
+    <div class="bg-white p-4 shadow flex items-center gap-7 max-w-md ml-10 rounded-lg">
+      <img src="https://starbucksstatic.cognizantorderserv.com/Items/Small/webP/100501.webp" alt="Java Chip Frappuccino" class="w-24 h-24 object-cover" />
+      <div class="flex-1">
+        <h3 class="text-lg font-medium">Java Chip Frappuccino</h3>
+        <p class="text-sm text-gray-500 mb-2">₹441.00</p>
+        <button class="bg-green-600 text-white px-4 py-1 rounded hover:bg-green-700 text-sm">
+          Add Item
+        </button>
+      </div>
+    </div>
+
+  </div>
+  </section>
+
+  <!-- content 2 -->
+  
+    <section class=" mx-auto px-6 mt-10 bg-gray-200  h-100">
+    <h2 class="text-2xl font-semibold mb-10 mt-10">Learn more about the world of coffee!</h2>
+
+    <div class="relative rounded-lg overflow-hidden shadow-lg">
+      <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=1600&q=80" alt="Coffee Brew" class="w-full h-96 object-cover opacity-100 hover:opacity-75 transition-opacity duration-300" />
+
+      <!-- Overlay Content -->
+      <div class="absolute inset-0 bg-black/50 text-white flex flex-col justify-end p-8">
+        <span class="bg-green-600 text-white text-xs px-2 py-1 rounded-full mb-2 w-max">Coffee Culture</span>
+        <h3 class="text-3xl font-bold mb-2">Art & Science Of Coffee Brewing</h3>
+        <p class="mb-4 text-sm max-w-md">Master the perfect brew with Starbucks! Learn the art and science of coffee brewing.</p>
+        <button class=" text-gray-900 font-medium px-6 py-2 rounded-full w-max hover:bg-white">
+          Learn More
+        </button>
+      </div>
+    </div>
+  </section>
+  
+  
+
+
+  <!-- footer -->
+
+<section>
+  
+  <footer class="bg-[#0e382c] text-white mt-10">
+    <section class="flex justify-center mt-5">
+<div class="max-w-7xl mx-auto px-6 py-12 grid grid-cols-1 sm:grid-cols-2 md:grid-cols-5 gap-8">
+
+    <!-- logp-image -->
+    <div class="mt-10">
+      <img src="https://www.starbucks.in/assets/icon/logo.png" alt="">
+    </div>
+
+    <!-- about us -->
+    <div>
+      <h4 class="font-semibold mb-4">About Us</h4>
+      
+      <ul class=" space-y-2 text-sm">
+        <li><a href="#" class="hover:underline">Our Company</a></li>
+        <li><a href="#" class="hover:underline">Our Coffee</a></li>
+        <li><a href="#" class="hover:underline">Stories and News</a></li>
+        <li><a href="#" class="hover:underline">Starbucks Archive</a></li>
+        <li><a href="#" class="hover:underline">Investor Relations</a></li>
+        <li><a href="#" class="hover:underline">Customer Service</a></li>
+        <li><a href="#" class="hover:underline">Contact Us</a></li>
+      </ul>
+    </div>
+
+    <!-- Careers -->
+    <div>
+      <h4 class="font-semibold mb-4">Careers</h4>
+      <ul class="space-y-2 text-sm">
+        <li><a href="#" class="hover:underline">Culture & Values</a></li>
+        <li><a href="#" class="hover:underline">Inclusion, Diversity & Equity</a></li>
+        <li><a href="#" class="hover:underline">College Achievement Plan</a></li>
+        <li><a href="#" class="hover:underline">Alumni Community</a></li>
+        <li><a href="#" class="hover:underline">U.S. Careers</a></li>
+        <li><a href="#" class="hover:underline">International Careers</a></li>
+      </ul>
+    </div>
+    
+    <!--Social Impact  -->
+    <div>
+      <h4 class="font-semibold mb-4">Social Impact</h4>
+      <ul class="space-y-2 text-sm">
+        <li><a href="#" class="hover:underline">People</a></li>
+        <li><a href="#" class="hover:underline">Planet</a></li>
+        <li><a href="#" class="hover:underline">Impact Reporting</a></li>
+      </ul>
+    </div>
+
+    <!--For Business Partners  -->
+    <div>
+     <h4 class="font-semibold mb-4">For Business Partners</h4>
+      <ul class="space-y-2 text-sm">
+        <li><a href="#" class="hover:underline">Landlord Support Center</a></li>
+        <li><a href="#" class="hover:underline">Suppliers</a></li>
+        <li><a href="#" class="hover:underline">Corp Gift Card Sales</a></li>
+        <li><a href="#" class="hover:underline">Office & Foodservice Coffee</a></li>
+        <li><a href="#" class="hover:underline">Order on the App</a></li>
+        <li><a href="#" class="hover:underline">Order on the Web</a></li>
+        <li><a href="#" class="hover:underline">Delivery</a></li>
+        <li><a href="#" class="hover:underline">Order & Pick Up Options</a></li>
+        <li><a href="#" class="hover:underline">Explore Coffee for Home</a></li>
+      </ul>
+    </div>
+
+  </div>
+    </section>
+  
+<div class="bg-[#0e382c] text-white px-6 py-8">
+  <div class="max-w-7xl mx-auto flex flex-col md:flex-row md:items-start md:justify-between space-y-6 md:space-y-0">
+
+    <!-- Social Media -->
+    <div>
+      <h3 class="font-semibold text-lg mb-3">SOCIAL MEDIA</h3>
+      <div class="flex items-center space-x-4 text-white text-2xl">
+        <!-- Instagram -->
+        <a href="#" aria-label="Instagram">
+          <img  src="https://www.starbucks.in/assets/icon/instagram.svg" alt="">
+        </a>
+        <!-- Facebook -->
+        <a href="#" aria-label="Facebook">
+        <img src="https://www.starbucks.in/assets/icon/facebook.svg" alt="">
+        </a>
+        <!-- X (Twitter) -->
+        <a href="#" aria-label="X">
+         
+          <img src="https://www.starbucks.in/assets/icon/twitter.svg" alt="">
+        </a>
+      </div>
+    </div>
+
+    <!-- App Downloads -->
+    <div class="fff">
+      <!-- App Store -->
+       <div class="f1">
+<a href="#" class="inline-block">
+        <img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg" 
+             alt="Download on the App Store" class="h-12" />
+      </a>
+       </div>
+      
+      <!-- Google Play -->
+      <div class="f2"><a href="#" class="inline-block">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/7/78/Google_Play_Store_badge_EN.svg" 
+             alt="Get it on Google Play" class="h-12" />
+      </a></div>
+    </div>
+
+  </div>
+</div>
+<!-- fff -->
+ <div class="bg-[#0e382c] text-white text-sm">
+  <!-- Divider Line -->
+  <hr class="border-gray-400 mx-4" />
+
+  <!-- Footer Bottom -->
+  <div class="max-w-7xl mx-auto px-4 py-4 flex flex-col md:flex-row justify-between items-center">
+    
+    <!-- Links -->
+    <div class="flex flex-wrap justify-center md:justify-start space-x-4 md:space-x-6">
+      <a href="#" class="hover:underline">Web Accessibility</a>
+      <span class="hidden md:inline-block border-l border-white h-4"></span>
+      
+      <a href="#" class="hover:underline">Privacy Statement</a>
+      <span class="hidden md:inline-block border-l border-white h-4"></span>
+      
+      <a href="#" class="hover:underline">Terms of Use</a>
+      <span class="hidden md:inline-block border-l border-white h-4"></span>
+      
+      <a href="#" class="hover:underline">Contact Us</a>
+    </div>
+
+    <!-- Copyright -->
+    <div class="mt-2 md:mt-0 text-center md:text-right">
+      © 2025 Starbucks Coffee Company. All rights reserved.
+    </div>
+  </div>
+</div>
+
+
+  
+  
+</footer>
+
+</section>
+
+
+</body>
+</html>

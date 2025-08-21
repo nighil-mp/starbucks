@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Starbucks</title>
+  <!-- title-logo -->
+   <link rel="icon" href="https://www.starbucks.in/assets/icon/logo.png">
+
+
+  <link rel="stylesheet" href="./style.css">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet" 
+  integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js" 
+  integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q" crossorigin="anonymous"></script>
+</head>
+<body>
+     <!-- navbar -->
+    <nav class="flex items-center justify-between px-6 py-3 shadow-sm">
+    
+    <!-- Logo -->
+    <div class="flex items-center">
+      <img src="https://www.starbucks.in/assets/icon/logo.png" class="h-8 w-8" alt="Starbucks Logo">
+    </div>
+
+    <!-- Menu Links -->
+    <ul class="hidden md:flex space-x-6 text-gray-700 font-medium text-sm">
+      <li><a href="./index4.html" class="text-black   pb-1">Home</a></li>
+      <li><a href="#">Gift</a></li>
+      <li><a href="./index.html">Order</a></li>
+      <li><a href="#">Pay</a></li>
+      <li><a href="#">Store</a></li>
+      <li><a href="#">Corporate Gifting</a></li>
+    </ul>
+
+    <!-- Search and Profile -->
+    <div class="flex items-center gap-4">
+      
+      <!-- Search Bar -->
+      <div class="relative hidden md:block">
+        <input type="text" placeholder="Looking for something specific?"
+          class="pl-10 pr-4 py-2 rounded-full bg-gray-100 border border-gray-300 text-sm focus:outline-none focus:ring-2 focus:ring-green-400 w-72" />
+        <i class="bi bi-search absolute left-3 top-2.5 text-gray-500 text-sm"></i>
+      </div>
+
+      <!-- Profile Icon -->
+      <div class="p-2 rounded-full border border-gray-300 cursor-pointer hover:bg-gray-100">
+        <i class="bi bi-person text-xl text-gray-600"></i>
+      </div>
+    </div>
+  </nav>
+  <!-- ======================================================= -->
+    <section>
+        <div class="min-h-screen bg-white font-sans">
+  <!-- Breadcrumb -->
+  <div class="p-4 text-sm text-gray-700">Home &gt; <span class="font-medium">Order</span></div>
+
+  <!-- Store Selection -->
+  <div class="bg-green-900 text-white p-6 relative">
+    <div class="flex items-center justify-between">
+      <div class="flex items-center space-x-2">
+        <svg class="w-5 h-5 text-white" fill="currentColor" viewBox="0 0 20 20">
+          <path d="M10 0C6.1 0 3 3.1 3 7c0 5.2 7 13 7 13s7-7.8 7-13c0-3.9-3.1-7-7-7zM5 7c0-2.8 2.2-5 5-5s5 2.2 5 5c0 2.6-3.3 7.4-5 9.7C8.3 14.4 5 9.6 5 7z"/>
+        </svg>
+        <span>No Store Selected</span>
+        <span class="text-sm ml-4">🕒 00 mins</span>
+      </div>
+      <div class="flex items-center space-x-2">
+        <button class="bg-white text-green-900 px-4 py-2 rounded-l-md font-medium">Dine-In</button>
+        <button class="bg-white text-green-900 px-4 py-2 rounded-r-md border-l border-green-800 font-medium">Takeaway</button>
+      </div>
+    </div>
+
+    <!-- Warning -->
+    <div class="bg-red-100 text-red-700 p-4 mt-4 rounded-md">
+      <div class="flex items-center">
+        <svg class="w-5 h-5 mr-2 text-red-500" fill="currentColor" viewBox="0 0 20 20">
+          <path d="M8.257 3.099c.765-1.36 2.68-1.36 3.446 0l6.518 11.595c.75 1.336-.213 3.006-1.723 3.006H3.462c-1.51 0-2.473-1.67-1.723-3.006L8.257 3.1zM11 14a1 1 0 11-2 0 1 1 0 012 0zm-1-2a1 1 0 01-1-1V9a1 1 0 112 0v2a1 1 0 01-1 1z"/>
+        </svg>
+        <span>No store found! Please enter a different location to find the nearest Starbucks.</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Navigation Tabs -->
+  <div class="bg-gray-100 px-6 py-3 flex space-x-6 text-gray-700 text-sm border-b border-gray-200">
+    <a href="#" class="hover:text-green-700">New</a>
+    <a href="#" class="hover:text-green-700">Bestseller</a>
+    <a href="#" class="font-semibold text-green-700 border-b-2 border-green-700">Drinks</a>
+    <a href="#" class="hover:text-green-700">Food</a>
+    <a href="#" class="hover:text-green-700">Merchandise</a>
+    <a href="#" class="hover:text-green-700">Coffee At Home</a>
+    <a href="#" class="hover:text-green-700">Ready to Eat</a>
+  </div>
+
+  <!-- Drinks Sub-Categories -->
+  <div class="flex overflow-x-auto space-x-4 px-6 py-4 bg-white border-b border-gray-200 text-sm text-gray-700">
+    <a href="#" class="font-semibold text-green-700 whitespace-nowrap">Espresso</a>
+    <a href="#" class="whitespace-nowrap">Frappuccino® Blended Beverages</a>
+    <a href="#" class="whitespace-nowrap">Other Beverages</a>
+    <a href="#" class="whitespace-nowrap">Brewed Coffee</a>
+    <a href="#" class="whitespace-nowrap">Tea</a>
+    <a href="#" class="whitespace-nowrap">Cold Brew</a>
+  </div>
+
+  <!-- Filter Chips -->
+  <div class="flex overflow-x-auto space-x-3 px-6 py-3 bg-white">
+    <button class="bg-gray-100 text-gray-700 px-4 py-1 rounded-full text-sm">Veg</button>
+    <button class="bg-gray-100 text-gray-700 px-4 py-1 rounded-full text-sm">Non-Veg</button>
+    <button class="bg-gray-100 text-gray-700 px-4 py-1 rounded-full text-sm">Milkshake</button>
+    <button class="bg-gray-100 text-gray-700 px-4 py-1 rounded-full text-sm">Contains Egg</button>
+    <button class="bg-gray-100 text-gray-700 px-4 py-1 rounded-full text-sm">Bekery</button>
+    <button class="bg-gray-100 text-gray-700 px-4 py-1 rounded-full text-sm">Cake</button>
+    <button class="bg-gray-100 text-gray-700 px-4 py-1 rounded-full text-sm">Dessert</button>
+    <button class="bg-gray-100 text-gray-700 px-4 py-1 rounded-full text-sm">Spicy</button>
+    <button class="bg-gray-100 text-gray-700 px-4 py-1 rounded-full text-sm">Sweet</button>
+    <button class="bg-gray-100 text-gray-700 px-4 py-1 rounded-full text-sm">Healthy</button>
+  </div>
+</div>
+     </section>
+     <!-- ======================================================================= -->
+      <section>
+        <div class="px-6 py-10 bg-white">
+  <!-- Section Title -->
+  <h2 class="text-2xl font-semibold text-gray-800 mb-2">Sandwiches & Wraps</h2>
+  <p class="text-gray-600 mb-6">
+    Signature breads made with fresh ingredients and in-house sauces.
+  </p>
+
+  <!-- Card Grid -->
+  <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+    
+    <!-- Card: Chilli Cheese Toast -->
+    <div class="bg-white rounded-xl shadow p-4 flex flex-col justify-between hover:shadow-lg transition">
+      <div class="flex gap-4">
+        <div class="w-24 h-24 flex-shrink-0 rounded-full overflow-hidden">
+          <img src="https://starbucksstatic.cognizantorderserv.com/Items/Small/104108.jpg" alt="Chilli Cheese Toast" class="w-full h-full object-cover">
+        </div>
+        <div class="flex-1">
+          <div class="flex items-center gap-2 mb-1">
+            <span class="w-4 h-4 bg-green-500 rounded-sm border border-black"></span>
+          </div>
+          <h3 class="font-semibold text-lg text-gray-900">Chilli Cheese Toast</h3>
+          <p class="text-sm text-gray-500">Per Serve (140 g) · 471 kcal</p>
+          <p class="text-sm text-gray-600 mt-1 line-clamp-2">
+            Cheesy and fiery snack on a toasted French-style baguette, t..
+          </p>
+        </div>
+      </div>
+      <div class="flex justify-between items-center mt-4">
+        <span class="text-lg font-semibold text-gray-800">₹ 372.75</span>
+        <button disabled class="bg-gray-300 text-white px-5 py-2 rounded-full font-semibold cursor-not-allowed">
+          Add Item
+        </button>
+      </div>
+    </div>
+
+    <!-- Card: Spinach & Corn Sandwich -->
+    <div class="bg-white rounded-xl shadow p-4 flex flex-col justify-between hover:shadow-lg transition">
+      <div class="flex gap-4">
+        <div class="w-24 h-24 flex-shrink-0 rounded-full overflow-hidden">
+          <img src="https://starbucksstatic.cognizantorderserv.com/Items/Small/115583_1.png" alt="Spinach & Corn Sandwich" class="w-full h-full object-cover">
+        </div>
+        <div class="flex-1">
+          <div class="flex items-center gap-2 mb-1">
+            <span class="w-4 h-4 bg-green-500 rounded-sm border border-black"></span>
+          </div>
+          <h3 class="font-semibold text-lg text-gray-900">Spinach & Corn Sandwich</h3>
+          <p class="text-sm text-gray-500">Per Serve (200 g) · 541 kcal</p>
+          <p class="text-sm text-gray-600 mt-1 line-clamp-2">
+            A savory blend of spinach and corn, garlic & herb aioli, mel..
+          </p>
+        </div>
+      </div>
+      <div class="flex justify-between items-center mt-4">
+        <span class="text-lg font-semibold text-gray-800">₹ 273.00</span>
+        <button disabled class="bg-gray-300 text-white px-5 py-2 rounded-full font-semibold cursor-not-allowed">
+          Add Item
+        </button>
+      </div>
+    </div>
+
+    <!-- Card: Chicken Salad Sandwich (Non-Veg) -->
+    <div class="bg-white rounded-xl shadow p-4 flex flex-col justify-between hover:shadow-lg transition">
+      <div class="flex gap-4">
+        <div class="w-24 h-24 flex-shrink-0 rounded-full overflow-hidden">
+          <img src="https://starbucksstatic.cognizantorderserv.com/Items/Small/101728_1.png" alt="Chicken Salad Sandwich" class="w-full h-full object-cover">
+        </div>
+        <div class="flex-1">
+          <div class="flex items-center gap-2 mb-1">
+            <span class="w-4 h-4 bg-red-500 rounded-sm border border-black"></span>
+          </div>
+          <h3 class="font-semibold text-lg text-gray-900">Chicken Salad Sandwich</h3>
+          <p class="text-sm text-gray-500">Per Serve (185 g) · 574 kcal</p>
+          <p class="text-sm text-gray-600 mt-1 line-clamp-2">
+            Tender chicken mixed with julienned colored bell peppers, gr..
+          </p>
+        </div>
+      </div>
+      <div class="flex justify-between items-center mt-4">
+        <span class="text-lg font-semibold text-gray-800">₹ 294.00</span>
+        <button disabled class="bg-gray-300 text-white px-5 py-2 rounded-full font-semibold cursor-not-allowed">
+          Add Item
+        </button>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+      </section>
+      <!-- *****************************************************************-->
+      <section>
+        <div class="px-6 py-10 bg-white">
+  
+  
+  <!-- Card Grid -->
+  <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+    
+    <!-- Card: Chilli Cheese Toast -->
+    <div class="bg-white rounded-xl shadow p-4 flex flex-col justify-between hover:shadow-lg transition">
+      <div class="flex gap-4">
+        <div class="w-24 h-24 flex-shrink-0 rounded-full overflow-hidden">
+          <img src="https://starbucksstatic.cognizantorderserv.com/Items/Small/104108.jpg" alt="Chilli Cheese Toast" class="w-full h-full object-cover">
+        </div>
+        <div class="flex-1">
+          <div class="flex items-center gap-2 mb-1">
+            <span class="w-4 h-4 bg-green-500 rounded-sm border border-black"></span>
+          </div>
+          <h3 class="font-semibold text-lg text-gray-900">Paneer Tikka Sandwich</h3>
+          <p class="text-sm text-gray-500">Per Serve (185 g )  - 537 kcal</p>
+          <p class="text-sm text-gray-600 mt-1 line-clamp-2">
+            Marinated tandoori paneer filling, sliced cheese, and whole 
+          </p>
+        </div>
+      </div>
+      <div class="flex justify-between items-center mt-4">
+        <span class="text-lg font-semibold text-gray-800">₹ 372.75</span>
+        <button disabled class="bg-gray-300 text-white px-5 py-2 rounded-full font-semibold cursor-not-allowed">
+          Add Item
+        </button>
+      </div>
+    </div>
+
+    <!-- Card: Spinach & Corn Sandwich -->
+    <div class="bg-white rounded-xl shadow p-4 flex flex-col justify-between hover:shadow-lg transition">
+      <div class="flex gap-4">
+        <div class="w-24 h-24 flex-shrink-0 rounded-full overflow-hidden">
+          <img src="https://starbucksstatic.cognizantorderserv.com/Items/Small/107566.png" alt="Spinach & Corn Sandwich" class="w-full h-full object-cover">
+        </div>
+        <div class="flex-1">
+          <div class="flex items-center gap-2 mb-1">
+            <span class="w-4 h-4 bg-green-500 rounded-sm border border-black"></span>
+          </div>
+          <h3 class="font-semibold text-lg text-gray-900">Avocado Salsa Sandwich</h3>
+          <p class="text-sm text-gray-500">Per Serve (170 g) - 337 kcal</p>
+          <p class="text-sm text-gray-600 mt-1 line-clamp-2">
+            A flavourful Avocado Sandwich with creamy guacamole, refresh..
+          </p>
+        </div>
+      </div>
+      <div class="flex justify-between items-center mt-4">
+        <span class="text-lg font-semibold text-gray-800">₹ 273.00</span>
+        <button disabled class="bg-gray-300 text-white px-5 py-2 rounded-full font-semibold cursor-not-allowed">
+          Add Item
+        </button>
+      </div>
+    </div>
+
+    <!-- Card: Chicken Salad Sandwich (Non-Veg) -->
+    <div class="bg-white rounded-xl shadow p-4 flex flex-col justify-between hover:shadow-lg transition">
+      <div class="flex gap-4">
+        <div class="w-24 h-24 flex-shrink-0 rounded-full overflow-hidden">
+          <img src="https://starbucksstatic.cognizantorderserv.com/Items/Small/101729.png" alt="Chicken Salad Sandwich" class="w-full h-full object-cover">
+        </div>
+        <div class="flex-1">
+          <div class="flex items-center gap-2 mb-1">
+            <span class="w-4 h-4 bg-red-500 rounded-sm border border-black"></span>
+          </div>
+          <h3 class="font-semibold text-lg text-gray-900">Smoked Chicken & Salami Sandwich</h3>
+          <p class="text-sm text-gray-500">Per Serve (150 g) - 399 kcal</p>
+          <p class="text-sm text-gray-600 mt-1 line-clamp-2">
+            A hearty Smoked Chicken & Salami Sandwich with tender smoked..
+          </p>
+        </div>
+      </div>
+      <div class="flex justify-between items-center mt-4">
+        <span class="text-lg font-semibold text-gray-800">₹ 294.00</span>
+        <button disabled class="bg-gray-300 text-white px-5 py-2 rounded-full font-semibold cursor-not-allowed">
+          Add Item
+        </button>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+      </section>
+      <!-- %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%-->
+      <section>
+        <div class="px-6 py-10 bg-white">
+  <!-- Section Title -->
+  
+
+  <!-- Card Grid -->
+  <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+    
+    <!-- Card: Chilli Cheese Toast -->
+    <div class="bg-white rounded-xl shadow p-4 flex flex-col justify-between hover:shadow-lg transition">
+      <div class="flex gap-4">
+        <div class="w-24 h-24 flex-shrink-0 rounded-full overflow-hidden">
+          <img src="https://starbucksstatic.cognizantorderserv.com/Items/Small/104108.jpg" alt="Chilli Cheese Toast" class="w-full h-full object-cover">
+        </div>
+        <div class="flex-1">
+          <div class="flex items-center gap-2 mb-1">
+            <span class="w-4 h-4 bg-green-500 rounded-sm border border-black"></span>
+          </div>
+          <h3 class="font-semibold text-lg text-gray-900">Chilli Cheese Toast</h3>
+          <p class="text-sm text-gray-500">Per Serve (140 g) · 471 kcal</p>
+          <p class="text-sm text-gray-600 mt-1 line-clamp-2">
+            Cheesy and fiery snack on a toasted French-style baguette, t..
+          </p>
+        </div>
+      </div>
+      <div class="flex justify-between items-center mt-4">
+        <span class="text-lg font-semibold text-gray-800">₹ 372.75</span>
+        <button disabled class="bg-gray-300 text-white px-5 py-2 rounded-full font-semibold cursor-not-allowed">
+          Add Item
+        </button>
+      </div>
+    </div>
+
+    <!-- Card: Spinach & Corn Sandwich -->
+    <div class="bg-white rounded-xl shadow p-4 flex flex-col justify-between hover:shadow-lg transition">
+      <div class="flex gap-4">
+        <div class="w-24 h-24 flex-shrink-0 rounded-full overflow-hidden">
+          <img src="https://starbucksstatic.cognizantorderserv.com/Items/Small/115583_1.png" alt="Spinach & Corn Sandwich" class="w-full h-full object-cover">
+        </div>
+        <div class="flex-1">
+          <div class="flex items-center gap-2 mb-1">
+            <span class="w-4 h-4 bg-green-500 rounded-sm border border-black"></span>
+          </div>
+          <h3 class="font-semibold text-lg text-gray-900">Spinach & Corn Sandwich</h3>
+          <p class="text-sm text-gray-500">Per Serve (200 g) · 541 kcal</p>
+          <p class="text-sm text-gray-600 mt-1 line-clamp-2">
+            A savory blend of spinach and corn, garlic & herb aioli, mel..
+          </p>
+        </div>
+      </div>
+      <div class="flex justify-between items-center mt-4">
+        <span class="text-lg font-semibold text-gray-800">₹ 273.00</span>
+        <button disabled class="bg-gray-300 text-white px-5 py-2 rounded-full font-semibold cursor-not-allowed">
+          Add Item
+        </button>
+      </div>
+    </div>
+
+    <!-- Card: Chicken Salad Sandwich (Non-Veg) -->
+    <div class="bg-white rounded-xl shadow p-4 flex flex-col justify-between hover:shadow-lg transition">
+      <div class="flex gap-4">
+        <div class="w-24 h-24 flex-shrink-0 rounded-full overflow-hidden">
+          <img src="https://starbucksstatic.cognizantorderserv.com/Items/Small/101728_1.png" alt="Chicken Salad Sandwich" class="w-full h-full object-cover">
+        </div>
+        <div class="flex-1">
+          <div class="flex items-center gap-2 mb-1">
+            <span class="w-4 h-4 bg-red-500 rounded-sm border border-black"></span>
+          </div>
+          <h3 class="font-semibold text-lg text-gray-900">Chicken Salad Sandwich</h3>
+          <p class="text-sm text-gray-500">Per Serve (185 g) · 574 kcal</p>
+          <p class="text-sm text-gray-600 mt-1 line-clamp-2">
+            Tender chicken mixed with julienned colored bell peppers, gr..
+          </p>
+        </div>
+      </div>
+      <div class="flex justify-between items-center mt-4">
+        <span class="text-lg font-semibold text-gray-800">₹ 294.00</span>
+        <button disabled class="bg-gray-300 text-white px-5 py-2 rounded-full font-semibold cursor-not-allowed">
+          Add Item
+        </button>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+      </section>
+</body>
+</html>

@@ -1,0 +1,476 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Starbucks</title>
+  <!-- title-logo -->
+   <link rel="icon" href="https://www.starbucks.in/assets/icon/logo.png">
+
+
+  <link rel="stylesheet" href="./style.css">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet" 
+  integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js" 
+  integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q" crossorigin="anonymous"></script>
+</head>
+<body>
+     <!-- navbar -->
+    <nav class="flex items-center justify-between px-6 py-3 shadow-sm">
+    
+    <!-- Logo -->
+    <div class="flex items-center">
+      <img src="https://www.starbucks.in/assets/icon/logo.png" class="h-8 w-8" alt="Starbucks Logo">
+    </div>
+
+    <!-- Menu Links -->
+    <ul class="hidden md:flex space-x-6 text-gray-700 font-medium text-sm">
+      <li><a href="#" class="text-green-600 border-b-2 border-green-600 pb-1">Home</a></li>
+      <li><a href="./index.html">Gift</a></li>
+      <li><a href="#">Order</a></li>
+      <li><a href="#">Pay</a></li>
+      <li><a href="#">Store</a></li>
+      <li><a href="#">Corporate Gifting</a></li>
+    </ul>
+
+    <!-- Search and Profile -->
+    <div class="flex items-center gap-4">
+      
+      <!-- Search Bar -->
+      <div class="relative hidden md:block">
+        <input type="text" placeholder="Looking for something specific?"
+          class="pl-10 pr-4 py-2 rounded-full bg-gray-100 border border-gray-300 text-sm focus:outline-none focus:ring-2 focus:ring-green-400 w-72" />
+        <i class="bi bi-search absolute left-3 top-2.5 text-gray-500 text-sm"></i>
+      </div>
+
+      <!-- Profile Icon -->
+      <div class="p-2 rounded-full border border-gray-300 cursor-pointer hover:bg-gray-100">
+        <i class="bi bi-person text-xl text-gray-600"></i>
+      </div>
+    </div>
+  </nav>
+    <!-- section content -->
+     <section>
+        <div class="min-h-screen bg-white font-sans">
+  <!-- Breadcrumb -->
+  <div class="p-4 text-sm text-gray-700">Home &gt; <span class="font-medium">Order</span></div>
+
+  <!-- Store Selection -->
+  <div class="bg-green-900 text-white p-6 relative">
+    <div class="flex items-center justify-between">
+      <div class="flex items-center space-x-2">
+        <svg class="w-5 h-5 text-white" fill="currentColor" viewBox="0 0 20 20">
+          <path d="M10 0C6.1 0 3 3.1 3 7c0 5.2 7 13 7 13s7-7.8 7-13c0-3.9-3.1-7-7-7zM5 7c0-2.8 2.2-5 5-5s5 2.2 5 5c0 2.6-3.3 7.4-5 9.7C8.3 14.4 5 9.6 5 7z"/>
+        </svg>
+        <span>No Store Selected</span>
+        <span class="text-sm ml-4">🕒 00 mins</span>
+      </div>
+      <div class="flex items-center space-x-2">
+        <button class="bg-white text-green-900 px-4 py-2 rounded-l-md font-medium">Dine-In</button>
+        <button class="bg-white text-green-900 px-4 py-2 rounded-r-md border-l border-green-800 font-medium">Takeaway</button>
+      </div>
+    </div>
+
+    <!-- Warning -->
+    <div class="bg-red-100 text-red-700 p-4 mt-4 rounded-md">
+      <div class="flex items-center">
+        <svg class="w-5 h-5 mr-2 text-red-500" fill="currentColor" viewBox="0 0 20 20">
+          <path d="M8.257 3.099c.765-1.36 2.68-1.36 3.446 0l6.518 11.595c.75 1.336-.213 3.006-1.723 3.006H3.462c-1.51 0-2.473-1.67-1.723-3.006L8.257 3.1zM11 14a1 1 0 11-2 0 1 1 0 012 0zm-1-2a1 1 0 01-1-1V9a1 1 0 112 0v2a1 1 0 01-1 1z"/>
+        </svg>
+        <span>No store found! Please enter a different location to find the nearest Starbucks.</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Navigation Tabs -->
+  <div class="bg-gray-100 px-6 py-3 flex space-x-6 text-gray-700 text-sm border-b border-gray-200">
+    <a href="#" class="hover:text-green-700">New</a>
+    <a href="#" class="hover:text-green-700">Bestseller</a>
+    <a href="#" class="font-semibold text-green-700 border-b-2 border-green-700">Drinks</a>
+    <a href="#" class="hover:text-green-700">Food</a>
+    <a href="#" class="hover:text-green-700">Merchandise</a>
+    <a href="#" class="hover:text-green-700">Coffee At Home</a>
+    <a href="#" class="hover:text-green-700">Ready to Eat</a>
+  </div>
+
+  <!-- Drinks Sub-Categories -->
+  <div class="flex overflow-x-auto space-x-4 px-6 py-4 bg-white border-b border-gray-200 text-sm text-gray-700">
+    <a href="#" class="font-semibold text-green-700 whitespace-nowrap">Espresso</a>
+    <a href="#" class="whitespace-nowrap">Frappuccino® Blended Beverages</a>
+    <a href="#" class="whitespace-nowrap">Other Beverages</a>
+    <a href="#" class="whitespace-nowrap">Brewed Coffee</a>
+    <a href="#" class="whitespace-nowrap">Tea</a>
+    <a href="#" class="whitespace-nowrap">Cold Brew</a>
+  </div>
+
+  <!-- Filter Chips -->
+  <div class="flex overflow-x-auto space-x-3 px-6 py-3 bg-white">
+    <button class="bg-gray-100 text-gray-700 px-4 py-1 rounded-full text-sm">Hot</button>
+    <button class="bg-gray-100 text-gray-700 px-4 py-1 rounded-full text-sm">Cold</button>
+    <button class="bg-gray-100 text-gray-700 px-4 py-1 rounded-full text-sm">Milkshake</button>
+    <button class="bg-gray-100 text-gray-700 px-4 py-1 rounded-full text-sm">Black</button>
+    <button class="bg-gray-100 text-gray-700 px-4 py-1 rounded-full text-sm">Blended</button>
+    <button class="bg-gray-100 text-gray-700 px-4 py-1 rounded-full text-sm">Caffeine Free</button>
+    <button class="bg-gray-100 text-gray-700 px-4 py-1 rounded-full text-sm">Nitro</button>
+    <button class="bg-gray-100 text-gray-700 px-4 py-1 rounded-full text-sm">On Tap</button>
+    <button class="bg-gray-100 text-gray-700 px-4 py-1 rounded-full text-sm">Ice Cream</button>
+    <button class="bg-gray-100 text-gray-700 px-4 py-1 rounded-full text-sm">Cream</button>
+  </div>
+</div>
+
+     </section>
+     <section>
+        <div class="px-6 py-10 bg-white">
+  <!-- Section Title -->
+  <h2 class="text-2xl font-semibold text-gray-800 mb-2">Espresso</h2>
+  <p class="text-gray-600 mb-6">
+    Our smooth signature Espresso Roast with rich flavor and caramelly sweetness is at the very heart of everything we do.
+  </p>
+
+  <!-- Cards Container -->
+  <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+    
+    <!-- Card -->
+    <div class="bg-white rounded-xl shadow p-4 flex flex-col justify-between hover:shadow-lg transition">
+      <!-- Top Section -->
+      <div class="flex gap-4">
+        <div class="w-24 h-24 flex-shrink-0 rounded-full bg-green-100 flex items-center justify-center overflow-hidden">
+          <img src="https://starbucksstatic.cognizantorderserv.com/Items/Small/113842.png" alt="Belgium Chocolate Latte" class="w-full h-full object-cover">
+        </div>
+        <div class="flex-1">
+          <div class="flex items-center gap-2 mb-1">
+            <span class="w-4 h-4 bg-green-500 rounded-sm border border-black"></span>
+            <span class="text-xs bg-green-100 text-green-800 font-semibold px-2 py-0.5 rounded-full">New Launch</span>
+          </div>
+          <h3 class="font-semibold text-lg text-gray-900">Belgium Chocolate Latte</h3>
+          <p class="text-sm text-gray-500 mt-0.5">SHORT(237 ml) · 240 kcal</p>
+          <p class="text-sm text-gray-600 mt-1 line-clamp-2">Espresso with decadent Belgian chocolate sauce, mocha sauce ..</p>
+        </div>
+      </div>
+
+      <!-- Price and Button -->
+      <div class="flex justify-between items-center mt-4">
+        <span class="text-lg font-semibold text-gray-800">₹ 430.50</span>
+        <button disabled class="bg-gray-300 text-white px-5 py-2 rounded-full font-semibold cursor-not-allowed">
+          Add Item
+        </button>
+      </div>
+    </div>
+
+    <!-- Repeat for each card -->
+    <div class="bg-white rounded-xl shadow p-4 flex flex-col justify-between hover:shadow-lg transition">
+      <div class="flex gap-4">
+        <div class="w-24 h-24 flex-shrink-0 rounded-full bg-green-100 flex items-center justify-center overflow-hidden">
+          <img src="https://starbucksstatic.cognizantorderserv.com/Items/Small/113849.png" alt="Iced Belgium Chocolate Latte" class="w-full h-full object-cover">
+        </div>
+        <div class="flex-1">
+          <div class="flex items-center gap-2 mb-1">
+            <span class="w-4 h-4 bg-green-500 rounded-sm border border-black"></span>
+            <span class="text-xs bg-green-100 text-green-800 font-semibold px-2 py-0.5 rounded-full">New Launch</span>
+          </div>
+          <h3 class="font-semibold text-lg text-gray-900">Iced Belgium Chocolate Latte</h3>
+          <p class="text-sm text-gray-500 mt-0.5">TALL(354 ml) · 343 kcal</p>
+          <p class="text-sm text-gray-600 mt-1 line-clamp-2">Espresso with decadent Belgian chocolate sauce, mocha sauce ..</p>
+        </div>
+      </div>
+      <div class="flex justify-between items-center mt-4">
+        <span class="text-lg font-semibold text-gray-800">₹ 472.50</span>
+        <button disabled class="bg-gray-300 text-white px-5 py-2 rounded-full font-semibold cursor-not-allowed">
+          Add Item
+        </button>
+      </div>
+    </div>
+
+    <!-- Another card -->
+    <div class="bg-white rounded-xl shadow p-4 flex flex-col justify-between hover:shadow-lg transition">
+      <div class="flex gap-4">
+        <div class="w-24 h-24 flex-shrink-0 rounded-full bg-orange-100 flex items-center justify-center overflow-hidden">
+          <img src="https://starbucksstatic.cognizantorderserv.com/Items/Small/115987.png" alt="Classic Iced Coffee" class="w-full h-full object-cover">
+        </div>
+        <div class="flex-1">
+          <div class="flex items-center gap-2 mb-1">
+            <span class="w-4 h-4 bg-green-500 rounded-sm border border-black"></span>
+          </div>
+          <h3 class="font-semibold text-lg text-gray-900">Classic Iced Coffee</h3>
+          <p class="text-sm text-gray-500 mt-0.5">SHORT(237 ml) · 128 kcal</p>
+          <p class="text-sm text-gray-600 mt-1 line-clamp-2">Savour our premium coffee made with top 3% Arabica beans in ..</p>
+        </div>
+      </div>
+      <div class="flex justify-between items-center mt-4">
+        <span class="text-lg font-semibold text-gray-800">₹ 236.25</span>
+        <button disabled class="bg-gray-300 text-white px-5 py-2 rounded-full font-semibold cursor-not-allowed">
+          Add Item
+        </button>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+     </section>
+     <section>
+        <div class="px-6 py-10 bg-white">
+  <!-- Section Title -->
+  
+<!-- =============================================================== -->
+
+  <!-- Cards Container -->
+  <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+    
+    <!-- Card -->
+    <div class="bg-white rounded-xl shadow p-4 flex flex-col justify-between hover:shadow-lg transition">
+      <!-- Top Section -->
+      <div class="flex gap-4">
+        <div class="w-24 h-24 flex-shrink-0 rounded-full bg-green-100 flex items-center justify-center overflow-hidden">
+          <img src="https://starbucksstatic.cognizantorderserv.com/Items/Small/115986.png" alt="Belgium Chocolate Latte" class="w-full h-full object-cover">
+        </div>
+        <div class="flex-1">
+          <div class="flex items-center gap-2 mb-1">
+            <span class="w-4 h-4 bg-green-500 rounded-sm border border-black"></span>
+            <span class="text-xs bg-green-100 text-green-800 font-semibold px-2 py-0.5 rounded-full">New Launch</span>
+          </div>
+          <h3 class="font-semibold text-lg text-gray-900">Belgium Chocolate Latte</h3>
+          <p class="text-sm text-gray-500 mt-0.5">SHORT(237 ml) · 240 kcal</p>
+          <p class="text-sm text-gray-600 mt-1 line-clamp-2">Espresso with decadent Belgian chocolate sauce, mocha sauce ..</p>
+        </div>
+      </div>
+
+      <!-- Price and Button -->
+      <div class="flex justify-between items-center mt-4">
+        <span class="text-lg font-semibold text-gray-800">₹ 430.50</span>
+        <button disabled class="bg-gray-300 text-white px-5 py-2 rounded-full font-semibold cursor-not-allowed">
+          Add Item
+        </button>
+      </div>
+    </div>
+
+    <!-- Repeat for each card -->
+    <div class="bg-white rounded-xl shadow p-4 flex flex-col justify-between hover:shadow-lg transition">
+      <div class="flex gap-4">
+        <div class="w-24 h-24 flex-shrink-0 rounded-full bg-green-100 flex items-center justify-center overflow-hidden">
+          <img src="https://starbucksstatic.cognizantorderserv.com/Items/Small/103973.jpg" alt="Iced Belgium Chocolate Latte" class="w-full h-full object-cover">
+        </div>
+        <div class="flex-1">
+          <div class="flex items-center gap-2 mb-1">
+            <span class="w-4 h-4 bg-green-500 rounded-sm border border-black"></span>
+            <span class="text-xs bg-green-100 text-green-800 font-semibold px-2 py-0.5 rounded-full">New Launch</span>
+          </div>
+          <h3 class="font-semibold text-lg text-gray-900">Iced Belgium Chocolate Latte</h3>
+          <p class="text-sm text-gray-500 mt-0.5">TALL(354 ml) · 343 kcal</p>
+          <p class="text-sm text-gray-600 mt-1 line-clamp-2">Espresso with decadent Belgian chocolate sauce, mocha sauce ..</p>
+        </div>
+      </div>
+      <div class="flex justify-between items-center mt-4">
+        <span class="text-lg font-semibold text-gray-800">₹ 472.50</span>
+        <button disabled class="bg-gray-300 text-white px-5 py-2 rounded-full font-semibold cursor-not-allowed">
+          Add Item
+        </button>
+      </div>
+    </div>
+
+    <!-- Another card -->
+    <div class="bg-white rounded-xl shadow p-4 flex flex-col justify-between hover:shadow-lg transition">
+      <div class="flex gap-4">
+        <div class="w-24 h-24 flex-shrink-0 rounded-full bg-orange-100 flex items-center justify-center overflow-hidden">
+          <img src="https://starbucksstatic.cognizantorderserv.com/Items/Small/103973.jpg" alt="Classic Iced Coffee" class="w-full h-full object-cover">
+        </div>
+        <div class="flex-1">
+          <div class="flex items-center gap-2 mb-1">
+            <span class="w-4 h-4 bg-green-500 rounded-sm border border-black"></span>
+          </div>
+          <h3 class="font-semibold text-lg text-gray-900">Classic Iced Coffee</h3>
+          <p class="text-sm text-gray-500 mt-0.5">SHORT(237 ml) · 128 kcal</p>
+          <p class="text-sm text-gray-600 mt-1 line-clamp-2">Savour our premium coffee made with top 3% Arabica beans in ..</p>
+        </div>
+      </div>
+      <div class="flex justify-between items-center mt-4">
+        <span class="text-lg font-semibold text-gray-800">₹ 236.25</span>
+        <button disabled class="bg-gray-300 text-white px-5 py-2 rounded-full font-semibold cursor-not-allowed">
+          Add Item
+        </button>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+     </section>
+     <section>
+        <div class="px-6 py-10 bg-white">
+  <!-- Section Title -->
+  <!-- ==================================================== ===================-->
+
+  <!-- Cards Container -->
+  <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+    
+    <!-- Card -->
+    <div class="bg-white rounded-xl shadow p-4 flex flex-col justify-between hover:shadow-lg transition">
+      <!-- Top Section -->
+      <div class="flex gap-4">
+        <div class="w-24 h-24 flex-shrink-0 rounded-full bg-green-100 flex items-center justify-center overflow-hidden">
+          <img src="https://starbucksstatic.cognizantorderserv.com/Items/Small/115986.png" alt="Belgium Chocolate Latte" class="w-full h-full object-cover">
+        </div>
+        <div class="flex-1">
+          <div class="flex items-center gap-2 mb-1">
+            <span class="w-4 h-4 bg-green-500 rounded-sm border border-black"></span>
+            <span class="text-xs bg-green-100 text-green-800 font-semibold px-2 py-0.5 rounded-full">New Launch</span>
+          </div>
+          <h3 class="font-semibold text-lg text-gray-900">Belgium Chocolate Latte</h3>
+          <p class="text-sm text-gray-500 mt-0.5">SHORT(237 ml) · 240 kcal</p>
+          <p class="text-sm text-gray-600 mt-1 line-clamp-2">Espresso with decadent Belgian chocolate sauce, mocha sauce ..</p>
+        </div>
+      </div>
+
+      <!-- Price and Button -->
+      <div class="flex justify-between items-center mt-4">
+        <span class="text-lg font-semibold text-gray-800">₹ 430.50</span>
+        <button disabled class="bg-gray-300 text-white px-5 py-2 rounded-full font-semibold cursor-not-allowed">
+          Add Item
+        </button>
+      </div>
+    </div>
+
+    <!-- Repeat for each card -->
+    <div class="bg-white rounded-xl shadow p-4 flex flex-col justify-between hover:shadow-lg transition">
+      <div class="flex gap-4">
+        <div class="w-24 h-24 flex-shrink-0 rounded-full bg-green-100 flex items-center justify-center overflow-hidden">
+          <img src="https://starbucksstatic.cognizantorderserv.com/Items/Small/103973.jpg" alt="Iced Belgium Chocolate Latte" class="w-full h-full object-cover">
+        </div>
+        <div class="flex-1">
+          <div class="flex items-center gap-2 mb-1">
+            <span class="w-4 h-4 bg-green-500 rounded-sm border border-black"></span>
+            <span class="text-xs bg-green-100 text-green-800 font-semibold px-2 py-0.5 rounded-full">New Launch</span>
+          </div>
+          <h3 class="font-semibold text-lg text-gray-900">Iced Belgium Chocolate Latte</h3>
+          <p class="text-sm text-gray-500 mt-0.5">TALL(354 ml) · 343 kcal</p>
+          <p class="text-sm text-gray-600 mt-1 line-clamp-2">Espresso with decadent Belgian chocolate sauce, mocha sauce ..</p>
+        </div>
+      </div>
+      <div class="flex justify-between items-center mt-4">
+        <span class="text-lg font-semibold text-gray-800">₹ 472.50</span>
+        <button disabled class="bg-gray-300 text-white px-5 py-2 rounded-full font-semibold cursor-not-allowed">
+          Add Item
+        </button>
+      </div>
+    </div>
+
+    <!-- Another card -->
+    <div class="bg-white rounded-xl shadow p-4 flex flex-col justify-between hover:shadow-lg transition">
+      <div class="flex gap-4">
+        <div class="w-24 h-24 flex-shrink-0 rounded-full bg-orange-100 flex items-center justify-center overflow-hidden">
+          <img src="https://starbucksstatic.cognizantorderserv.com/Items/Small/103973.jpg" alt="Classic Iced Coffee" class="w-full h-full object-cover">
+        </div>
+        <div class="flex-1">
+          <div class="flex items-center gap-2 mb-1">
+            <span class="w-4 h-4 bg-green-500 rounded-sm border border-black"></span>
+          </div>
+          <h3 class="font-semibold text-lg text-gray-900">Classic Iced Coffee</h3>
+          <p class="text-sm text-gray-500 mt-0.5">SHORT(237 ml) · 128 kcal</p>
+          <p class="text-sm text-gray-600 mt-1 line-clamp-2">Savour our premium coffee made with top 3% Arabica beans in ..</p>
+        </div>
+      </div>
+      <div class="flex justify-between items-center mt-4">
+        <span class="text-lg font-semibold text-gray-800">₹ 236.25</span>
+        <button disabled class="bg-gray-300 text-white px-5 py-2 rounded-full font-semibold cursor-not-allowed">
+          Add Item
+        </button>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+     </section>
+     <section>
+        <div class="px-6 py-10 bg-white">
+  <!-- Section Title -->
+  
+<!-- ============================================================================== -->
+
+  <!-- Cards Container -->
+  <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+    
+    <!-- Card -->
+    <div class="bg-white rounded-xl shadow p-4 flex flex-col justify-between hover:shadow-lg transition">
+      <!-- Top Section -->
+      <div class="flex gap-4">
+        <div class="w-24 h-24 flex-shrink-0 rounded-full bg-green-100 flex items-center justify-center overflow-hidden">
+          <img src="https://starbucksstatic.cognizantorderserv.com/Items/Small/112539.jpg" alt="Belgium Chocolate Latte" class="w-full h-full object-cover">
+        </div>
+        <div class="flex-1">
+          <div class="flex items-center gap-2 mb-1">
+            <span class="w-4 h-4 bg-green-500 rounded-sm border border-black"></span>
+            <span class="text-xs bg-green-100 text-green-800 font-semibold px-2 py-0.5 rounded-full">New Launch</span>
+          </div>
+          <h3 class="font-semibold text-lg text-gray-900">Belgium Chocolate Latte</h3>
+          <p class="text-sm text-gray-500 mt-0.5">SHORT(237 ml) · 240 kcal</p>
+          <p class="text-sm text-gray-600 mt-1 line-clamp-2">Espresso with decadent Belgian chocolate sauce, mocha sauce ..</p>
+        </div>
+      </div>
+
+      <!-- Price and Button -->
+      <div class="flex justify-between items-center mt-4">
+        <span class="text-lg font-semibold text-gray-800">₹ 430.50</span>
+        <button disabled class="bg-gray-300 text-white px-5 py-2 rounded-full font-semibold cursor-not-allowed">
+          Add Item
+        </button>
+      </div>
+    </div>
+
+    <!-- Repeat for each card -->
+    <div class="bg-white rounded-xl shadow p-4 flex flex-col justify-between hover:shadow-lg transition">
+      <div class="flex gap-4">
+        <div class="w-24 h-24 flex-shrink-0 rounded-full bg-green-100 flex items-center justify-center overflow-hidden">
+          <img src="https://starbucksstatic.cognizantorderserv.com/Items/Small/109244.png" alt="Iced Belgium Chocolate Latte" class="w-full h-full object-cover">
+        </div>
+        <div class="flex-1">
+          <div class="flex items-center gap-2 mb-1">
+            <span class="w-4 h-4 bg-green-500 rounded-sm border border-black"></span>
+            <span class="text-xs bg-green-100 text-green-800 font-semibold px-2 py-0.5 rounded-full">New Launch</span>
+          </div>
+          <h3 class="font-semibold text-lg text-gray-900">Iced Belgium Chocolate Latte</h3>
+          <p class="text-sm text-gray-500 mt-0.5">TALL(354 ml) · 343 kcal</p>
+          <p class="text-sm text-gray-600 mt-1 line-clamp-2">Espresso with decadent Belgian chocolate sauce, mocha sauce ..</p>
+        </div>
+      </div>
+      <div class="flex justify-between items-center mt-4">
+        <span class="text-lg font-semibold text-gray-800">₹ 472.50</span>
+        <button disabled class="bg-gray-300 text-white px-5 py-2 rounded-full font-semibold cursor-not-allowed">
+          Add Item
+        </button>
+      </div>
+    </div>
+
+    <!-- Another card -->
+    <div class="bg-white rounded-xl shadow p-4 flex flex-col justify-between hover:shadow-lg transition">
+      <div class="flex gap-4">
+        <div class="w-24 h-24 flex-shrink-0 rounded-full bg-orange-100 flex items-center justify-center overflow-hidden">
+          <img src="https://starbucksstatic.cognizantorderserv.com/Items/Small/117061.png" alt="Classic Iced Coffee" class="w-full h-full object-cover">
+        </div>
+        <div class="flex-1">
+          <div class="flex items-center gap-2 mb-1">
+            <span class="w-4 h-4 bg-green-500 rounded-sm border border-black"></span>
+          </div>
+          <h3 class="font-semibold text-lg text-gray-900">Classic Iced Coffee</h3>
+          <p class="text-sm text-gray-500 mt-0.5">SHORT(237 ml) · 128 kcal</p>
+          <p class="text-sm text-gray-600 mt-1 line-clamp-2">Savour our premium coffee made with top 3% Arabica beans in ..</p>
+        </div>
+      </div>
+      <div class="flex justify-between items-center mt-4">
+        <span class="text-lg font-semibold text-gray-800">₹ 236.25</span>
+        <button disabled class="bg-gray-300 text-white px-5 py-2 rounded-full font-semibold cursor-not-allowed">
+          Add Item
+        </button>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+     </section>
+
+     <!-- nexr row -->
+      
+</body>
+</html>

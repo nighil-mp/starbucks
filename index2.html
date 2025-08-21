@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Starbucks</title>
+  <!-- title-logo -->
+   <link rel="icon" href="https://www.starbucks.in/assets/icon/logo.png">
+
+
+  <link rel="stylesheet" href="./style.css">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet" 
+  integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js" 
+  integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q" crossorigin="anonymous"></script>
+</head>
+<body>
+
+    <!-- navbar -->
+    <nav class="flex items-center justify-between px-6 py-3 shadow-sm">
+    
+    <!-- Logo -->
+    <div class="flex items-center">
+      <img src="https://www.starbucks.in/assets/icon/logo.png" class="h-8 w-8" alt="Starbucks Logo">
+    </div>
+
+    <!-- Menu Links -->
+    <ul class="hidden md:flex space-x-6 text-gray-700 font-medium text-sm">
+      <li><a href="index.html" class="text-black  pb-1">Home</a></li>
+      <li><a href="#">Gift</a></li>
+      <li><a href="#">Order</a></li>
+      <li><a href="#">Pay</a></li>
+      <li><a href="#">Store</a></li>
+      <li><a href="#">Corporate Gifting</a></li>
+    </ul>
+
+    <!-- Search and Profile -->
+    <div class="flex items-center gap-4">
+      
+      <!-- Search Bar -->
+      <div class="relative hidden md:block">
+        <input type="text" placeholder="Looking for something specific?"
+          class="pl-10 pr-4 py-2 rounded-full bg-gray-100 border border-gray-300 text-sm focus:outline-none focus:ring-2 focus:ring-green-400 w-72" />
+        <i class="bi bi-search absolute left-3 top-2.5 text-gray-500 text-sm"></i>
+      </div>
+
+      <!-- Profile Icon -->
+      <div class="p-2 rounded-full border border-gray-300 cursor-pointer hover:bg-gray-100">
+        <i class="bi bi-person text-xl text-gray-600"></i>
+      </div>
+    </div>
+  </nav>
+    
+
+  <!-- header -->
+   <div class="p-4 bg-white">
+  <!-- Breadcrumb -->
+  <div class="text-sm text-gray-600 mb-2">
+    Home &gt; <span class="text-black font-medium">Order</span>
+  </div>
+
+  <!-- Store Selection Header -->
+  <div class="bg-green-900 text-white p-4 rounded-md flex flex-col md:flex-row md:items-center md:justify-between space-y-4 md:space-y-0">
+    <!-- Store & Time -->
+    <div class="flex items-center space-x-4">
+      <!-- Store Icon + Text -->
+      <div class="flex items-center space-x-2">
+        <svg class="w-5 h-5 text-white" fill="none" stroke="currentColor" stroke-width="2"
+             viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round"
+                d="M17.657 16.657L13.414 12.414a4 4 0 10-5.657 5.657l4.243 4.243a8 8 0 1011.314-11.314l-4.243 4.243z"/>
+        </svg>
+        <span class="text-sm">No Store Selected</span>
+      </div>
+
+      <!-- Clock Icon + Time -->
+      <div class="flex items-center space-x-1">
+        <svg class="w-4 h-4 text-white" fill="none" stroke="currentColor" stroke-width="2"
+             viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round"
+                d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/>
+        </svg>
+        <span class="text-sm font-semibold">00 mins</span>
+      </div>
+    </div>
+
+    <!-- Toggle Buttons -->
+    <div class="flex items-center border rounded-md overflow-hidden">
+      <button class="px-4 py-2 bg-green-800 text-white font-medium flex items-center space-x-2">
+        <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2"
+             viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round"
+                d="M12 6v6h4"/>
+        </svg>
+        <span>Dine-In</span>
+      </button>
+      <button class="px-4 py-2 bg-white text-black font-medium flex items-center space-x-2">
+        <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2"
+             viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round"
+                d="M3 3h18v18H3V3z"/>
+        </svg>
+        <span>Takeaway</span>
+      </button>
+    </div>
+  </div>
+
+ 
+
+  <!-- Tab Navigation -->
+  <div class="mt-6 border-t border-gray-200 flex ju space-x-8 text-gray-600 font-medium text-sm">
+    <a href="#" class="pt-2 pb-1 border-b-2 border-transparent hover:border-gray-300">New</a>
+    <a href="#" class="pt-2 pb-1 border-b-2 border-green-600 text-green-600">Bestseller</a>
+    <a href="#" class="pt-2 pb-1 border-b-2 border-transparent hover:border-gray-300">Drinks</a>
+    <a href="#" class="pt-2 pb-1 border-b-2 border-transparent hover:border-gray-300">Food</a>
+    <a href="#" class="pt-2 pb-1 border-b-2 border-transparent hover:border-gray-300">Merchandise</a>
+    <a href="#" class="pt-2 pb-1 border-b-2 border-transparent hover:border-gray-300">Coffee At Home</a>
+    <a href="#" class="pt-2 pb-1 border-b-2 border-transparent hover:border-gray-300">Ready to Eat</a>
+  </div>
+</div>
+
+<!-- sales -->
+ <div class="p-6 bg-white">
+  <!-- Section Title -->
+  <div class="mb-6">
+    <h2 class="text-2xl font-semibold text-gray-900">Bestseller</h2>
+    <p class="text-gray-600 mt-1">
+      Everyone's favorite Starbucks put together in a specially curated collection.
+    </p>
+  </div>
+
+  <!-- Product Grid -->
+ <section class="p-8">
+ <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+    <!-- Product Card -->
+    <div class="bg-white border border-gray-200 rounded-xl shadow-sm p-4 flex flex-col justify-between hover:shadow-md transition">
+      <!-- Image + Info -->
+      <div class="flex items-start space-x-4">
+        <img src="https://starbucksstatic.cognizantorderserv.com/Items/Small/100501.jpg" alt="Java Chip Frappuccino"
+             class="w-20 h-20 rounded-full object-cover" />
+
+        <div class="flex-1">
+          <!-- Veg Icon + Name -->
+          <div class="flex items-center space-x-2">
+            <span class="w-4 h-4 border-2 border-green-700 rounded-sm flex items-center justify-center">
+              <span class="w-2 h-2 bg-green-700 rounded-sm"></span>
+            </span>
+            <h3 class="text-lg font-semibold text-gray-900">Java Chip Frappuccino</h3>
+          </div>
+
+          <div class="text-sm text-gray-500 mt-1">
+            TALL(354 ml) · 392 kcal
+          </div>
+
+          <p class="text-gray-600 text-sm mt-1">
+            Mocha sauce and Frappuccino® chips blended with with Frappu..
+          </p>
+        </div>
+      </div>
+
+      <!-- Price + Button -->
+      <div class="mt-6 flex items-center justify-between">
+        <span class="text-lg font-semibold text-gray-800">₹ 441.00</span>
+        <button class="bg-gray-300 text-gray-700 text-sm font-medium px-5 py-2 rounded-full cursor-not-allowed">
+          Add Item
+        </button>
+      </div>
+    </div>
+
+    <!-- Repeat Product Card (2nd) -->
+    <div class="bg-white border border-gray-200 rounded-xl shadow-sm p-4 flex flex-col justify-between hover:shadow-md transition">
+      <div class="flex items-start space-x-4">
+        <img src="https://starbucksstatic.cognizantorderserv.com/Items/Small/103515.jpg" alt="Double Chocolate Chip"
+             class="w-20 h-20 rounded-full object-cover" />
+
+        <div class="flex-1">
+          <div class="flex items-center space-x-2">
+            <span class="w-4 h-4 border-2 border-green-700 rounded-sm flex items-center justify-center">
+              <span class="w-2 h-2 bg-green-700 rounded-sm"></span>
+            </span>
+            <h3 class="text-lg font-semibold text-gray-900">Double Chocolate Chip Frappuccino</h3>
+          </div>
+          <div class="text-sm text-gray-500 mt-1">
+            TALL(354 ml) · 415 kcal
+          </div>
+          <p class="text-gray-600 text-sm mt-1">
+            Rich mocha-flavored sauce meets up with chocolaty chips, mil..
+          </p>
+        </div>
+      </div>
+
+      <div class="mt-6 flex items-center justify-between">
+        <span class="text-lg font-semibold text-gray-800">₹ 462.00</span>
+        <button class="bg-gray-300 text-gray-700 text-sm font-medium px-5 py-2 rounded-full cursor-not-allowed">
+          Add Item
+        </button>
+      </div>
+    </div>
+
+    <!-- Product Card (3rd) -->
+    <div class="bg-white border border-gray-200 rounded-xl shadow-sm p-4 flex flex-col justify-between hover:shadow-md transition">
+      <div class="flex items-start space-x-4">
+        <img src="https://starbucksstatic.cognizantorderserv.com/Items/Small/112539.jpg" alt="Picco Cappuccino"
+             class="w-20 h-20 rounded-full object-cover" />
+
+        <div class="flex-1">
+          <div class="flex items-center space-x-2">
+            <span class="w-4 h-4 border-2 border-green-700 rounded-sm flex items-center justify-center">
+              <span class="w-2 h-2 bg-green-700 rounded-sm"></span>
+            </span>
+            <h3 class="text-lg font-semibold text-gray-900">Picco Cappuccino</h3>
+          </div>
+          <div class="text-sm text-gray-500 mt-1">
+            PICCO(180 ml) · 95 kcal
+          </div>
+          <p class="text-gray-600 text-sm mt-1">
+            Dark, Rich in flavour espresso lies in wait under a smoothed..
+          </p>
+        </div>
+      </div>
+
+      <div class="mt-6 flex items-center justify-between">
+        <span class="text-lg font-semibold text-gray-800">₹ 194.25</span>
+        <button class="bg-gray-300 text-gray-700 text-sm font-medium px-5 py-2 rounded-full cursor-not-allowed">
+          Add Item
+        </button>
+      </div>
+    </div>
+  </div>
+ </section>
+
+  <section class="p-8">
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+    <!-- Product Card -->
+    <div class="bg-white border border-gray-200 rounded-xl shadow-sm p-4 flex flex-col justify-between hover:shadow-md transition">
+      <!-- Image + Info -->
+      <div class="flex items-start space-x-4">
+        <img src="https://starbucksstatic.cognizantorderserv.com/Items/Small/100433.jpg" alt="Java Chip Frappuccino"
+             class="w-20 h-20 rounded-full object-cover" />
+
+        <div class="flex-1">
+          <!-- Veg Icon + Name -->
+          <div class="flex items-center space-x-2">
+            <span class="w-4 h-4 border-2 border-green-700 rounded-sm flex items-center justify-center">
+              <span class="w-2 h-2 bg-green-700 rounded-sm"></span>
+            </span>
+            <h3 class="text-lg font-semibold text-gray-900">Java Chip Frappuccino</h3>
+          </div>
+
+          <div class="text-sm text-gray-500 mt-1">
+            TALL(354 ml) · 392 kcal
+          </div>
+
+          <p class="text-gray-600 text-sm mt-1">
+            Mocha sauce and Frappuccino® chips blended with with Frappu..
+          </p>
+        </div>
+      </div>
+
+      <!-- Price + Button -->
+      <div class="mt-6 flex items-center justify-between">
+        <span class="text-lg font-semibold text-gray-800">₹ 441.00</span>
+        <button class="bg-gray-300 text-gray-700 text-sm font-medium px-5 py-2 rounded-full cursor-not-allowed">
+          Add Item
+        </button>
+      </div>
+    </div>
+
+    <!-- Repeat Product Card (2nd) -->
+    <div class="bg-white border border-gray-200 rounded-xl shadow-sm p-4 flex flex-col justify-between hover:shadow-md transition">
+      <div class="flex items-start space-x-4">
+        <img src="https://starbucksstatic.cognizantorderserv.com/Items/Small/105468.jpg" alt="Double Chocolate Chip"
+             class="w-20 h-20 rounded-full object-cover" />
+
+        <div class="flex-1">
+          <div class="flex items-center space-x-2">
+            <span class="w-4 h-4 border-2 border-green-700 rounded-sm flex items-center justify-center">
+              <span class="w-2 h-2 bg-green-700 rounded-sm"></span>
+            </span>
+            <h3 class="text-lg font-semibold text-gray-900">Double Chocolate Chip Frappuccino</h3>
+          </div>
+          <div class="text-sm text-gray-500 mt-1">
+            TALL(354 ml) · 415 kcal
+          </div>
+          <p class="text-gray-600 text-sm mt-1">
+            Rich mocha-flavored sauce meets up with chocolaty chips, mil..
+          </p>
+        </div>
+      </div>
+
+      <div class="mt-6 flex items-center justify-between">
+        <span class="text-lg font-semibold text-gray-800">₹ 462.00</span>
+        <button class="bg-gray-300 text-gray-700 text-sm font-medium px-5 py-2 rounded-full cursor-not-allowed">
+          Add Item
+        </button>
+      </div>
+    </div>
+
+    <!-- Product Card (3rd) -->
+    <div class="bg-white border border-gray-200 rounded-xl shadow-sm p-4 flex flex-col justify-between hover:shadow-md transition">
+      <div class="flex items-start space-x-4">
+        <img src="https://www.starbucks.in/assets/icon/Drinks.webp" alt="Picco Cappuccino"
+             class="w-20 h-20 rounded-full object-cover" />
+
+        <div class="flex-1">
+          <div class="flex items-center space-x-2">
+            <span class="w-4 h-4 border-2 border-green-700 rounded-sm flex items-center justify-center">
+              <span class="w-2 h-2 bg-green-700 rounded-sm"></span>
+            </span>
+            <h3 class="text-lg font-semibold text-gray-900">Picco Cappuccino</h3>
+          </div>
+          <div class="text-sm text-gray-500 mt-1">
+            PICCO(180 ml) · 95 kcal
+          </div>
+          <p class="text-gray-600 text-sm mt-1">
+            Dark, Rich in flavour espresso lies in wait under a smoothed..
+          </p>
+        </div>
+      </div>
+
+      <div class="mt-6 flex items-center justify-between">
+        <span class="text-lg font-semibold text-gray-800">₹ 194.25</span>
+        <button class="bg-gray-300 text-gray-700 text-sm font-medium px-5 py-2 rounded-full cursor-not-allowed">
+          Add Item
+        </button>
+      </div>
+    </div>
+  </div>
+  </section>
+</div>
+
+
+
+
+
+
+
+
+</body>
+</html>
